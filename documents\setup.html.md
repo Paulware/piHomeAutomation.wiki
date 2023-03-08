@@ -1,5 +1,5 @@
 # Create 16gb sd card with basic raspberry pi image <p>
-1. Copying from Raspberry Pi Os located at url: https://www.raspberrypi.com/software/operating-systems/<br>
+1. Copy Raspberry Pi Os located at url: https://www.raspberrypi.com/software/operating-systems/<br>
    Select option for "Testing on Raspberry Pi OS with desktop and recommended software" : Feb 21 2023 (2.7 gb) <br>
    download using the link: link: https://downloads.raspberrypi.org/raspios_full_armhf/images/raspios_full_armhf-2023-02-22/2023-02-21-raspios-bullseye-armhf-full.img.xz
 <p>
