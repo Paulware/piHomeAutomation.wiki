@@ -11,3 +11,4 @@
 <p>  
 4. create 16gb sd card with 2023-02-21-raspios-bullseye-armf-full.img and win32diskimager
 <p>
+<img src="documents/images/screen1.jpeg">
