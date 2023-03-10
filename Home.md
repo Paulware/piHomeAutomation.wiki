@@ -16,7 +16,7 @@ Welcome to the piHomeAutomation wiki!
            </ul>
      </li>
 
-   ![](https://github.com/Paulware/piHomeAutomation/blob/main/wikiImages/screen1.jpeg){:width="260px"}
+   ![](https://github.com/Paulware/piHomeAutomation/blob/main/wikiImages/screen1.jpeg{:width="260px"})
 
    </ul>
 
