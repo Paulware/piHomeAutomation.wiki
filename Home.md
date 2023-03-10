@@ -15,6 +15,6 @@ Welcome to the piHomeAutomation wiki!
                  </li>
            </ul>
      </li>
-     <img src="wikiImages/screen1.jpeg">
+     <img src="documents/screen1.jpeg">
    </ul>
 
