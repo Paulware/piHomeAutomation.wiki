@@ -15,6 +15,7 @@ Welcome to the piHomeAutomation wiki!
                  </li>
            </ul>
      </li>
+     [[https://github.com/Paulware/piHomeAutomation/blob/master/img/screen1.jpeg|alt=octocat]]
      <img src="https://github.com/Paulware/piHomeAutomation/blob/master/img/screen1.jpeg">
      [[https://github.com/Paulware/piHomeAutomation/blob/master/img/screen1.jpeg|alt=octocat]]
      <img src="screen1.jpeg">
