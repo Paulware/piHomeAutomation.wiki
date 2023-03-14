@@ -23,4 +23,9 @@
 <p>
 10. Using putty, connect to ip address: 192.168.4.1, user: root, password: raspberry
 <p>
-<img src="documents/images/screen1.jpeg">
+11. cd /boot, ./piAutomation.sh, select options in this order: l, c, (there will be errors), c (again this time no errors), d, m (not sure if this is necessary)
+<p>
+12. reboot
+<p>
+13. Connect wifi again to pi4, Using putty, connect to ip address: 192.168.4.1, user: root, password: raspberry
+  
