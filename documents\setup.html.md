@@ -27,5 +27,7 @@
 <p>
 12. reboot
 <p>
-13. Connect wifi again to pi4, Using putty, connect to ip address: 192.168.4.1, user: root, password: raspberry
+13. Connect wifi again to pi4, open a browser page to 192.168.4.1/Paulware/index.php, Home Automation Center should be displayed.
+<p>
+This concludes the setup 
   
