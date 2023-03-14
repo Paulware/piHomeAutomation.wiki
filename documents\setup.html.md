@@ -11,4 +11,8 @@
 <p>  
 4. create 16gb sd card with 2023-02-21-raspios-bullseye-armf-full.img and win32diskimager
 <p>
+5. Copy Paulware and piHomeAutomation.sh to sd card /boot directory using windows explorer
+<p>
+6. Place sd card in pi4, connected to the internet and bring up a screen terminal
+<p>
 <img src="documents/images/screen1.jpeg">
