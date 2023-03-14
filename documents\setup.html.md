@@ -13,6 +13,14 @@
 <p>
 5. Copy Paulware directory and piHomeAutomation.sh to sd card /boot directory using windows explorer
 <p>
-6. Place sd card in pi4, connected to the internet and bring up a screen terminal
+6. Place sd card in pi4, connected to the internet and power up for the first time, answering setup questions (do not update software)
+<p>
+7. Restart the system and bring up a screen terminal, enter these commands: cd /boot, sudo ./piAutomation.sh
+<p>
+8. Select these options in order: 0, 1, 2
+<p>
+9. Reboot the system, now connect to the wifi accesspoint: pi4, password ABCD1234.
+<p>
+10. Using putty, connect to ip address: 192.168.4.1, user: root, password: raspberry
 <p>
 <img src="documents/images/screen1.jpeg">
