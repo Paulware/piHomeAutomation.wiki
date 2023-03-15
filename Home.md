@@ -1,22 +1,6 @@
 Welcome to the piHomeAutomation wiki!
    <ul>
      <li><a href="documents\setup.html">Create a 16gb SD card</a></li>
-     <li>Prepare sd card for home automation (see also https://randomnerdtutorials.com/raspberry-pi-apache-mysql-php-lamp-server/)
-            <ul>
-                 <li>Insert the sd card into a windows pc and copy piAutomation.sh to /boot directory of the sd card</li>
-                 <li>Place the sd card into a raspberry pi</li>
-                 <li>Power up raspberry pi</li>
-                 <li>Attach the raspberry pi to a screen, keyboard and mouse and connect the internet cable</li>
-                 <li>Start a terminal and execute the commands:
-                    <ul>
-                        <li>cd /boot</li>
-                        <li>./piAutomation.sh</li>
-                    </ul>
-                 </li>
-           </ul>
-     </li>
-
-   ![](https://github.com/Paulware/piHomeAutomation/blob/main/wikiImages/screen1.jpeg)
-
+     <li><a href="documents\setup8.html">Create a 8gb SD card</a></li>
    </ul>
 
